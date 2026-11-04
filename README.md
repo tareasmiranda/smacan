@@ -3,4 +3,4 @@
 
 Un proyecto disen~ado para tener la tontera en la tontera jaja
 
-![](./docs/diagrama.png)
+![](docs/diagrama.png)
