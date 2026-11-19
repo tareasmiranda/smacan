@@ -1,0 +1,9 @@
+# --- Flashing & programming tools ---
+esptool>=5.0          # Flash MicroPython firmware onto the ESP32
+mpremote>=0.4         # Official MicroPython tool: REPL, file upload, run scripts
+
+# --- Optional: for local MQTT testing / debugging ---
+paho-mqtt>=2.0        # Quick Python MQTT client for bench tests
+
+# --- Optional: if you add unit tests later ---
+pytest>=8.0
